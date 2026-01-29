@@ -1,0 +1,101 @@
+
+Practice Drill 1
+
+1. Create the directory structure
+
+$ mkdir hello
+// mkdir is used to create a new directory
+
+$ cd hello
+// cd is used to change the directory
+
+$ mkdir five one
+
+$ cd five
+
+$ mkdir six
+
+$ cd six
+
+$ touch c.txt
+// touch is used to create a file
+
+$ mkdir seven
+
+$ cd seven
+
+$ touch error.log
+
+$ cd
+
+$ cd hello/one
+
+$ touch a.txt b.txt
+
+$ mkdir two
+
+$ cd two
+
+$ touch d.txt
+
+$ mkdir three
+
+$ cd three
+
+$ touch e.txt
+
+$ mkdir four
+
+$ cd four
+
+$ touch access.log
+
+$ tree hello
+// tree shows the structure of the directory
+
+hello
+├── five
+│   └── six
+│       ├── c.txt
+│       └── seven
+│           └── error.log
+└── one
+    ├── a.txt
+    ├── b.txt
+    └── two
+        ├── d.txt
+        └── three
+            ├── e.txt
+            └── four
+                └── access.log
+
+2. Delete all the files having the .log extension
+
+$ cd hello
+
+$ find . -name "*.log" -delete
+// find is used to search files
+
+3. Adding the content to a.txt
+
+$ cd hello/one
+
+$ nano a.txt
+// nano command is used to open and edit the text file
+
+4. Delete the directory named five
+
+$ rm -r five
+// rm -r is used to delete the directory
+
+5. Rename the one directory to uno
+
+$ mv one uno
+// mv command is used to rename and move the directory
+
+6. Move a.txt to the two directory
+
+$ cd uno
+
+$ mv a.txt two
+
